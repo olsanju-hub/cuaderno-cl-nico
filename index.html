@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicina Familiar y Comunitaria - Recursos y Docencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .medical-gradient { background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-teal-700 font-bold text-xl tracking-tight">MFyC Docencia</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="hover:text-teal-600 px-3 py-2 font-medium">Inicio</a>
+                        <a href="#sobre-mi" class="hover:text-teal-600 px-3 py-2 font-medium">Sobre mí</a>
+                        <a href="#recursos" class="hover:text-teal-600 px-3 py-2 font-medium">Recursos</a>
+                        <a href="#urgencias" class="hover:text-teal-600 px-3 py-2 font-medium">Urgencias</a>
+                        <a href="#ecg" class="hover:text-teal-600 px-3 py-2 font-medium">ECG</a>
+                        <a href="#contacto" class="bg-teal-700 text-white px-4 py-2 rounded-lg hover:bg-teal-800 transition">Contacto</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-2">
+            <a href="#inicio" class="block py-2">Inicio</a>
+            <a href="#sobre-mi" class="block py-2">Sobre mí</a>
+            <a href="#recursos" class="block py-2">Recursos</a>
+            <a href="#urgencias" class="block py-2">Urgencias</a>
+            <a href="#ecg" class="block py-2">ECG</a>
+            <a href="#contacto" class="block py-2 text-teal-700 font-bold">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Inicio -->
+    <section id="inicio" class="pt-32 pb-20 medical-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Medicina Familiar y Comunitaria:<br>Recursos y Docencia</h1>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto mb-10">
+                Espacio de encuentro entre la práctica clínica, la docencia y el aprendizaje continuo para residentes y profesionales de la salud.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#recursos" class="bg-white text-teal-800 px-8 py-3 rounded-full font-semibold hover:bg-slate-100 transition">Ver Recursos</a>
+                <a href="#urgencias" class="bg-teal-900/30 border border-white/30 text-white px-8 py-3 rounded-full font-semibold hover:bg-teal-900/40 transition">Sección Urgencias</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+                <div class="p-8 md:p-12 w-full">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6 border-b-2 border-teal-500 pb-2 inline-block">Sobre mí</h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        Soy residente de Medicina Familiar y Comunitaria con interés específico en la atención integral del paciente adulto, la toma de decisiones clínicas y la docencia.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-center space-x-3 text-slate-700">
+                            <i class="fas fa-check-circle text-teal-500"></i>
+                            <span>Atención al paciente complejo</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-700">
+                            <i class="fas fa-check-circle text-teal-500"></i>
+                            <span>Medicina de Urgencias</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-700">
+                            <i class="fas fa-check-circle text-teal-500"></i>
+                            <span>Electrocardiografía clínica</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-700">
+                            <i class="fas fa-check-circle text-teal-500"></i>
+                            <span>Razonamiento clínico</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos -->
+    <section id="recursos" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Recursos de Medicina de Familia</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Materiales de apoyo para facilitar el razonamiento clínico en Atención Primaria.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Tarjeta 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-teal-600">
+                    <div class="text-teal-600 mb-4 text-2xl"><i class="fas fa-stethoscope"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Patología Frecuente</h3>
+                    <p class="text-sm text-slate-500">Esquemas diagnósticos y resúmenes terapéuticos de consulta diaria.</p>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-teal-600">
+                    <div class="text-teal-600 mb-4 text-2xl"><i class="fas fa-heartbeat"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Prevención y Salud</h3>
+                    <p class="text-sm text-slate-500">Herramientas de promoción de la salud y protocolos de cribado.</p>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-teal-600">
+                    <div class="text-teal-600 mb-4 text-2xl"><i class="fas fa-user-injured"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Paciente Complejo</h3>
+                    <p class="text-sm text-slate-500">Manejo de la cronicidad y polifarmacia en el adulto mayor.</p>
+                </div>
+                <!-- Tarjeta 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition border-t-4 border-teal-600">
+                    <div class="text-teal-600 mb-4 text-2xl"><i class="fas fa-file-medical-alt"></i></div>
+                    <h3 class="font-bold text-lg mb-2">Pruebas Complementarias</h3>
+                    <p class="text-sm text-slate-500">Guías rápidas para la interpretación de analíticas e imagen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgencias -->
+    <section id="urgencias" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">Urgencias</h2>
+                    <p class="text-lg text-slate-600 mb-6">
+                        Materiales enfocados en la valoración inicial del paciente agudo, el enfoque sindrómico y la priorización diagnóstica.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="bg-teal-100 text-teal-700 rounded p-1"><i class="fas fa-bolt"></i></span>
+                            <div>
+                                <h4 class="font-semibold">Algoritmos de decisión</h4>
+                                <p class="text-sm text-slate-500">Esquemas rápidos para situaciones críticas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="bg-teal-100 text-teal-700 rounded p-1"><i class="fas fa-notes-medical"></i></span>
+                            <div>
+                                <h4 class="font-semibold">Protocolos de Priorización</h4>
+                                <p class="text-sm text-slate-500">Sistemas de triaje y manejo sindrómico inicial.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 w-full">
+                    <div class="bg-slate-200 rounded-2xl aspect-video flex items-center justify-center border-2 border-dashed border-slate-300">
+                        <span class="text-slate-400 font-medium">[Imagen de Entorno Clínico de Urgencias]</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECG y Sesiones -->
+    <section id="ecg" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">ECG y Sesiones Clínicas</h2>
+                <p class="text-slate-400">Archivo personal de docencia y aprendizaje especializado en electrocardiografía.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-teal-500 transition">
+                    <h4 class="font-bold text-teal-400 mb-3 uppercase tracking-wider text-xs">Área Destacada</h4>
+                    <h3 class="text-xl font-bold mb-4">Lectura Sistemática del ECG</h3>
+                    <p class="text-slate-300 mb-6">Metodología paso a paso para no pasar por alto hallazgos críticos en el trazado.</p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">Arritmias</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">SCA</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">Conducción</span>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-teal-500 transition">
+                    <h4 class="font-bold text-teal-400 mb-3 uppercase tracking-wider text-xs">Recursos Docentes</h4>
+                    <h3 class="text-xl font-bold mb-4">Sesiones Clínicas</h3>
+                    <p class="text-slate-300 mb-6">Compendio de presentaciones y revisiones bibliográficas realizadas durante la residencia.</p>
+                    <div class="flex flex-wrap gap-2 text-xs">
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">Presentaciones</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">Revisiones</span>
+                        <span class="bg-slate-700 px-3 py-1 rounded-full">Casos Reales</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-slate-900 mb-6">Contacto Profesional</h2>
+            <p class="text-slate-600 mb-10">
+                ¿Interesado en colaborar o intercambiar recursos docentes? Puedes contactarme a través de las vías oficiales.
+            </p>
+            
+            <form class="space-y-4 text-left bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Nombre</label>
+                        <input type="text" class="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-teal-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                        <input type="email" class="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-teal-500 outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1">Mensaje</label>
+                    <textarea rows="4" class="w-full px-4 py-2 rounded-lg border border-slate-200 focus:ring-2 focus:ring-teal-500 outline-none"></textarea>
+                </div>
+                <button type="button" onclick="alert('Funcionalidad de envío no disponible en esta demo.')" class="w-full bg-teal-700 text-white font-bold py-3 rounded-lg hover:bg-teal-800 transition">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 py-10 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-slate-500 text-sm">© 2024 Medicina Familiar y Comunitaria - Recursos y Docencia.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu móvil toggle
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menu al hacer click en enlace
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
